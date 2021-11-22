@@ -11,7 +11,7 @@ BOTrased collects the following data with regards to your profile on Discord:
 
 ## Discord Guild Data
 BOTrased collects the following data with regards to guilds (servers):
-* The unique, 18-digit ID of any server that BOTrased has ever been in - this is used to identify servers in order to provide personalised settings for the behaviour of BOTrased
+* The unique, 18-digit ID of any server that BOTrased has ever been in - this is used to identify servers in order to provide personalised settings for the behaviour of BOTrased globally across the guilds that it is in
 
 ## Data Required for the Function of Commands
 BOTrased stores the following data for use in serving commands:
